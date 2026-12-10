@@ -18,18 +18,20 @@
     closed = [];
   });
 
-  // 우측 플로팅 메뉴: 현재 위치 표시
-  var links = [].slice.call(document.querySelectorAll('.float a'));
-  var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  // 상단/우측 메뉴: 현재 위치 표시 (상단 메뉴는 아래 밑줄)
+  var groups = [].slice.call(document.querySelectorAll('.top, .float'));
+  function setActive(id) {
+    groups.forEach(function (g) {
+      [].forEach.call(g.querySelectorAll('a'), function (a) {
+        a.classList.toggle('on', a.getAttribute('href') === '#' + id);
+      });
+    });
+  }
+  var ids = ['about', 'skills', 'experiences', 'projects'];
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) {
-          var i = targets.indexOf(e.target);
-          links.forEach(function (l, n) { l.classList.toggle('on', n === i); });
-        }
-      });
+      entries.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
     }, { rootMargin: '-40% 0px -55% 0px' });
-    targets.forEach(function (t) { if (t) io.observe(t); });
+    ids.forEach(function (id) { var t = document.getElementById(id); if (t) io.observe(t); });
   }
 })();
