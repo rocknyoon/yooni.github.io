@@ -34,4 +34,16 @@
     }, { rootMargin: '-40% 0px -55% 0px' });
     ids.forEach(function (id) { var t = document.getElementById(id); if (t) io.observe(t); });
   }
+
+  // 맨 위로 버튼: 스크롤 내리면 나타나고, 누르면 맨 위로
+  var topBtn = document.getElementById('to-top');
+  if (topBtn) {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var toggleTop = function () { topBtn.classList.toggle('show', window.scrollY > 500); };
+    window.addEventListener('scroll', toggleTop, { passive: true });
+    toggleTop();
+    topBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  }
 })();
