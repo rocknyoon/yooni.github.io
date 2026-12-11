@@ -141,3 +141,12 @@ footer span{color:var(--ink);font-weight:600}
 .wf text.tx{font-size:12px;fill:var(--ink)}
 .wf .wl{fill:none;stroke:var(--bd);stroke-width:1}
 .wf .hd2{fill:var(--bd)}
+
+/* 프로젝트01 UI 설계: 왼쪽 이미지 높이 = 오른쪽 3장 묶음 높이, 소제목은 이미지 안 */
+.ui1{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:stretch}
+.ui1 .tall{position:relative}
+.ui1 .tall img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.ui1 .stk{gap:14px}
+figure.in{position:relative}
+figure.in figcaption{position:absolute;top:8px;right:8px;margin:0;padding:1px 7px;border-radius:4px;background:rgba(255,255,255,.75);font-size:12px;line-height:1.5;text-align:right}
+@media(max-width:820px){.ui1{grid-template-columns:1fr;gap:16px}.ui1 .tall img{position:static;height:auto}}
