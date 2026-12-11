@@ -129,3 +129,15 @@ footer span{color:var(--ink);font-weight:600}
   h2,h3,h4{break-after:avoid}
   .sec{padding:24px 0 8px}
 }
+
+/* 워크플로우 (피그마 좌표 그대로 그린 SVG) */
+.wf{overflow-x:auto}
+.wf svg{display:block;width:100%;min-width:640px;height:auto;font-family:inherit;font-size:14px}
+.wf .bx{fill:#fff;stroke:var(--bd);stroke-width:1}
+.wf .bx.hl{fill:var(--hl)}
+.wf .tg{fill:var(--box)}
+.wf text{fill:var(--text);font-weight:500;dominant-baseline:central}
+.wf text.b{fill:var(--ink);font-weight:600}
+.wf text.tx{font-size:12px;fill:var(--ink)}
+.wf .wl{fill:none;stroke:var(--bd);stroke-width:1}
+.wf .hd2{fill:var(--bd)}
