@@ -1,35 +1,44 @@
-# yooni.github.io
-Personal portfolio website
-Yooni's Portfolio
+# 조윤서 | Portfolio
 
-Personal Portfolio Website
+**Platform Operations & Quality Assurance**
+작은 문제를 발견하고, 더 나은 방법으로 연결합니다.
 
-개인의 경험과 프로젝트를 기록하고 소개하기 위해 제작한 포트폴리오 웹사이트입니다.
+🔗 **[https://rocknyoon.github.io/yooni.github.io/](https://rocknyoon.github.io/yooni.github.io/)**
 
-지속적인 콘텐츠 업데이트와 UI 개선을 통해 사용자에게 더 나은 경험을 제공하는 것을 목표로 합니다.
+글로벌 웹 운영·QA 경험과 AI 기반 업무 자동화 프로젝트를 정리한 포트폴리오 사이트입니다.
 
-🌐 Website: https://rocknyoon.github.io/yooni.github.io/
+## 사이트 구성
 
-Overview
+| 섹션 | 내용 |
+|---|---|
+| About | 소개, 연락처, PDF 다운로드 |
+| Skills | 디지털 운영·QA / AI 기반 업무 개선 / UX·UI·서비스 기획 / 데이터·문서 관리 |
+| Experiences | PTKOREA 플랫폼 운영팀, 미래내일 일경험 |
+| Projects | 웹 페이지 콘텐츠 추출 자동화 시스템, 블로그 발행 자동화 AI Agent 기획, 캐뜨 서비스 기획 |
 
-개인의 역량과 경험을 한눈에 확인할 수 있도록 구성한 웹 포트폴리오입니다.
+## 사용 기술
 
-About : 자기소개 및 핵심 역량
+- HTML / CSS / JavaScript (프레임워크 없이 정적 페이지)
+- 디자인: Figma
+- 폰트: Pretendard GOV
+- 배포: GitHub Pages
+- 제작 방식: 기획·디자인·콘텐츠는 직접 작성하고, 구현은 AI(Claude)와 자연어로 협업해 진행
+- 워크플로우 도표: 코드로 그린 벡터 도표(SVG)
 
-Skills : 보유 기술 및 활용 도구
+## 폴더 구조
 
-Experiences : 주요 경험 및 활동
+```
+├── index.html      # 페이지 구조와 내용
+├── style.css       # 디자인
+├── script.js       # 메뉴 위치 표시, 토글, PDF 저장, 맨 위로 버튼
+└── assets/         # 이미지
+```
 
-Projects : 프로젝트 소개 및 수행 내용
+## 참고
 
-<b>[스킬 쓰기]</b>
+- **PDF 다운로드**: 버튼을 누르면 인쇄창이 열립니다. 대상을 `PDF로 저장`으로 선택해 주세요. 토글은 자동으로 펼쳐져 저장됩니다.
+- **업무 스크린샷**: 실제 업무 스크린샷이며, 보안상 흐림 처리했습니다.
 
-yooni.github.io/
-├── assets/       # 이미지 및 기타 리소스
-├── index.html    # 웹페이지 구조
-├── style.css     # 디자인 및 레이아웃
-├── script.js     # 인터랙션 및 기능
-├── README.md     # 포트폴리오 요약 및 사용 기술 설명
-└── LICENSE       # 라이선스
+## Contact
 
-Last Updated: 2026.12.11
+choyoonseo1227@gmail.com
