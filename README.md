@@ -5,7 +5,7 @@
 
 🔗 **[https://rocknyoon.github.io/yooni.github.io/](https://rocknyoon.github.io/yooni.github.io/)**
 
-글로벌 웹 운영·QA 경험과 AI 기반 업무 자동화 프로젝트를 정리한 포트폴리오 사이트입니다.
+글로벌 웹 운영 및QA 경험과 AI 기반 업무 자동화 프로젝트를 정리한 조윤서의 포트폴리오 사이트입니다.
 
 ## 사이트 구성
 
